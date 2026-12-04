@@ -10,7 +10,6 @@ The project covers the complete workflow — from planning and developing a resp
 ## 🌐 Live Website
 
 **Website:** https://sparkling-hall-64c0.karanmadav123.workers.dev/
-
 ---
 
 ## 🎯 Project Objectives
