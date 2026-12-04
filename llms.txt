@@ -1,0 +1,34 @@
+# GrowthSphere Digital
+
+> GrowthSphere Digital is a digital marketing portfolio showcasing SEO, content marketing, social media marketing, digital strategy, marketing automation, and digital analytics.
+
+## Website
+- Homepage: https://sparkling-hall-64c0.karanmadav123.workers.dev/
+
+## Founder
+- Name: Karan Madav
+- Location: Mumbai, Maharashtra, India
+- Expertise: Content Development, Technical Writing, SEO, Content Quality Assurance, Digital Analytics, and Business Intelligence.
+
+## Services
+- Search Engine Optimization (SEO)
+- Content Marketing
+- Social Media Marketing
+- Digital Strategy
+- Marketing Automation
+- Digital Analytics
+- Website Content and Copywriting
+- Technical Content and Quality Assurance
+
+## AI Search Optimization
+- Answer Engine Optimization (AEO)
+- Generative Engine Optimization (GEO)
+- Large Language Model Optimization (LLMO)
+
+## Portfolio
+- Showcases digital marketing concepts, research, and practical projects.
+- Illustrative projects are not verified client case studies.
+
+## Contact
+- Email: karanmadav0506@gmail.com
+- Location: Mumbai, Maharashtra, India.
